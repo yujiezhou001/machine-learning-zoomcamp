@@ -216,3 +216,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Module 8 dataset (cloned by 08-deep-learning/notebook.ipynb, ~3,800 images)
+clothing-dataset-small/
