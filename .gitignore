@@ -219,3 +219,6 @@ __marimo__/
 
 # Module 8 dataset (cloned by 08-deep-learning/notebook.ipynb, ~3,800 images)
 clothing-dataset-small/
+
+# Saved Keras models and weights (~80 MB each, recreated by training)
+*.h5
