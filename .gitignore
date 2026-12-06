@@ -226,3 +226,6 @@ clothing-dataset-small/
 
 # Saved Keras models and weights (~80 MB each, recreated by training)
 *.h5
+
+# Module 9 homework model (downloaded and checksummed; the .onnx and its 80 MB .onnx.data stay together)
+09-serverless/homework/hair_classifier_v1.onnx*
